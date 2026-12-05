@@ -1,0 +1,8 @@
+{
+  "name": "eos-builder",
+  "private": true,
+  "description": "Static web app that turns ticket data into end-of-shift report rows. No build step, no dependencies.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,25 @@
+Groups	Id	Task Link	Fault Description	Fault Code	Severity	Priority	OLA	Datacenter Code	Cluster	Location	Times in Ofr	State	Device Operational State	Status Comments	Group	Relationships	Datacenter Location	Work Window Start Date	Task Type	Description	Fulfillment Id	Mdm Id	Property Group	SLA	Task Current Status	Task Next Step	Deployment Task Eta	Deployment Id	Created Date	Scheduled ETA Arrival Date	Expedite	Standard Signal Index	Purchase Order	PRD PO	Rmaid	Asset Tag	Asset Name	Device Type	Time in Queue	Assigned To
+ -> BL21																																								
+BL21	10000000101	https://example.com/tasks/10000000101	Fake: Investigate Rack Manager	100001	4	4	2d, 3h, 10m	BL21	TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	"Please check the device.
+
+Second paragraph, with a comma."				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>
+BL21	10000000102	https://example.com/tasks/10000000102	Batch Repair: DIMM, DIMM	100002	4	4	2d, 3h, 10m	BL21	TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	"{""$type"":""Diag/1.1"",""Action"":""Replace"",""FaultCode"":""60001"",""PartFailures"":[{""SerialNumber"":""FAKE123"",""Location"":""Slot 1, Front""}]}
+
+RoleInstance: FakeWorker_01
+Exception:
+FakeException: {""Action"":""Replace"",""Count"":2}
+   at Fake.Module.Run()
+
+"				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>
+BL21	10000000103	https://example.com/tasks/10000000103	Fake errors - Hard Errors (cannot be corrected unless pages are mapped out)	100003	4	4	2d, 3h, 10m	BL21	TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	Short description				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>
+ -> BL24																																								
+BL24	10000000201	https://example.com/tasks/10000000201	Fake Extended Diagnostics, Stress Test, Config Validation	100004	4	4	2d, 3h, 10m	BL24	TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	"{""$type"":""Diag/1.1"",""Action"":""Replace"",""FaultCode"":""60001"",""PartFailures"":[{""SerialNumber"":""FAKE123"",""Location"":""Slot 1, Front""}]}
+
+RoleInstance: FakeWorker_01
+Exception:
+FakeException: {""Action"":""Replace"",""Count"":2}
+   at Fake.Module.Run()
+
+"				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>
+BL24	10000000202	https://example.com/tasks/10000000202	HW Fault with DIMMs	100005	4	4	2d, 3h, 10m		TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	Datacenter Code left blank on purpose				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>
+BL21	10000000101	https://example.com/tasks/10000000101	Fake: Investigate Rack Manager	100001	4	4	2d, 3h, 10m	BL21	TESTCL01	XX01/F00C00-AA000/1_01		Resolved			TEAM				AzureRMA	Duplicate ID on purpose				2d, 3h, 10m					2026-11-05T12:00:00.000+00:00									Blade	5d, 2h	Test User (EXAMPLE CORP) <v-testuser@example.com>

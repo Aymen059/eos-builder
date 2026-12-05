@@ -1,0 +1,15 @@
+# Never commit real ticket data or screenshots.
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.xlsx
+
+# Exception: the fake sample data in sample-data/ is safe to commit.
+!sample-data/*.csv
+
+.DS_Store
+
+# Local tooling
+.claude/
+node_modules/

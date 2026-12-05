@@ -1,0 +1,8 @@
+Groups,Id,Fault Description,Fault Code,Severity,Priority,OLA,Datacenter Code,Cluster,Location
+BL21,10000000001,Disk drive failure in slot 3,123456,2,P2,24h,BL21,CL-01,R01-U10
+BL21,10000000002,Power supply unit not detected,23456,3,P3,48h,BL21,CL-01,R01-U12
+BL24,10000000003,Memory DIMM correctable errors exceeded,345678,3,P3,48h,BL24,CL-02,R02-U04
+BL24,10000000004,"Network cable reseat, link down",45678,2,P2,24h,,CL-02,R02-U08
+BL21,10000000005,Fan module failure,567890,3,P3,48h,BL21,CL-03,R03-U01
+BL21,10000000002,Power supply unit not detected,23456,3,P3,48h,BL21,CL-01,R01-U12
+,1000000006,BMC unresponsive after reboot...,6789,2,P2,24h,,CL-03,R03-U15
